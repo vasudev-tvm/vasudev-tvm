@@ -1,16 +1,22 @@
-## Hi there 👋
+ Hi, I'm Vasudev J.S 👋
 
-<!--
-**vasudev-tvm/vasudev-tvm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an incoming CS undergrad from Trivandrum, Kerala, interested in AI/ML and software development.
 
-Here are some ideas to get you started:
+## Currently
+- 🌱 Learning Python from scratch
+- 📚 Starting B.Tech CS (AI/ML) soon
+- 🔨 Building small projects to get hands-on experience
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Goals
+- Get comfortable with Python and data structures
+- Explore machine learning over the next few years
+- Build a portfolio of real projects
+
+## Tech I'm Learning
+![Python](https://img.shields.io/badge/Python-Beginner-blue)
+
+## Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vasudev-blue)](your-linkedin-url-here)
+
+---
+*Just getting started. Watch this space.*
