@@ -13,9 +13,9 @@ I'm an incoming CS undergrad from Trivandrum, Kerala, interested in AI/ML and so
 - Build a portfolio of real projects
 
 ## Tech I'm Learning
-![Python](https://img.shields.io/badge/Python-Beginner-blue)
+![Python](https://img.shields.io/badge/Python-Beginner-blue)]
 
 ## Connect
-[![LinkedIn](https://www.linkedin.com/in/vasudev-j-s-431256437)
+[![LinkedIn](https://www.linkedin.com/in/vasudev-j-s-431256437)]
 ---
 *Just getting started. Watch this space.*
