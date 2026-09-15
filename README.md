@@ -17,6 +17,5 @@ I'm an incoming CS undergrad from Trivandrum, Kerala, interested in AI/ML and so
 
 ## Connect
 [![LinkedIn](https://www.linkedin.com/in/vasudev-j-s-431256437)
-
 ---
 *Just getting started. Watch this space.*
