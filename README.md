@@ -4,7 +4,7 @@ I'm an incoming CS undergrad from Trivandrum, Kerala, interested in AI/ML and so
 
 ## Currently
 - 🌱 Learning Python from scratch
-- 📚 Starting B.Tech CS (AI/ML) soon
+- 📚 Studying B.Tech CS (AI/ML)
 - 🔨 Building small projects to get hands-on experience
 
 ## Goals
@@ -16,7 +16,7 @@ I'm an incoming CS undergrad from Trivandrum, Kerala, interested in AI/ML and so
 ![Python](https://img.shields.io/badge/Python-Beginner-blue)
 
 ## Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vasudev-blue)](your-linkedin-url-here)
+[![LinkedIn](https://www.linkedin.com/in/vasudev-j-s-431256437)
 
 ---
 *Just getting started. Watch this space.*
